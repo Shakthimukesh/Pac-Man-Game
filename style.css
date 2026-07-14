@@ -1,0 +1,8 @@
+body{
+    text-align: center;
+}
+#board{
+    position: relative;
+    top: 20px;
+    background-color: rgb(2, 2, 2);
+}
